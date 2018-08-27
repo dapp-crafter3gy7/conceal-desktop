@@ -25,6 +25,7 @@ public:
 
   QString getAddress() const;
   QString getLabel() const;
+  QString getPaymentId() const;  
 
 private:
   QScopedPointer<Ui::NewAddressDialog> m_ui;
